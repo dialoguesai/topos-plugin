@@ -5,6 +5,7 @@ They belong to the Topos plugin (https://github.com/dialoguesai/topos-plugin): T
 a node on this computer that holds the user's own data and answers questions from it.
 
 These skills are:
+ - pair-topos -> "skills/pair-topos/SKILL.md"
  - topos-add-fact-pack -> "skills/topos-add-fact-pack/SKILL.md"
  - topos-add-source -> "skills/topos-add-source/SKILL.md"
  - topos-ask -> "skills/topos-ask/SKILL.md"
@@ -15,6 +16,7 @@ IMPORTANT: You MUST read the SKILL.md file whenever the description of the skill
 
 <available_skills>
 
+pair-topos: `Link an existing local-only TOPOS node to a Dialogues account. Use when someone asks to pair their running TOPOS or get the code to connect it.`
 topos-add-fact-pack: `Turn a plain request ("keep track of the books I read", "remember my workouts") into a fact pack on the person's own Topos. Draft the pack YAML, check it and its trigger words, try its examples on the local model, then open one owner approval that adds the pack and switches it on (and reads history only if the person asks). Works without a Dialogues account. Use when someone wants Topos to start noticing a new kind of fact in their own records; connecting a new data source is the topos-add-source skill.`
 topos-add-source: `Create a private local Topos source from JSON, JSONL or CSV through the node CLI. Inspect a sample, prepare and validate its definition, open the owner's approval prompt, and verify installation and import. Works without a Dialogues account, developer API key or Sheaf registration. Use for adding a new custom source to a person's Topos; existing connector setup and public registry publishing are separate workflows.`
 topos-ask: `Answer a question from the user's own Topos (their messages, mail, chat history, coding sessions and the facts and goals derived from them) through the plugin's Topos tools. Use whenever the user asks about their own history, data, contacts, projects or past conversations — "what have I been building", "what did I ask Claude Code yesterday", "who did I talk to about X", "how many sessions last month", "what's in my Topos" — or names Topos.`
